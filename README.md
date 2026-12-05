@@ -219,10 +219,7 @@ Komutu **tek başına ve net** söyle (cümle içinde söylenince basmaz, yanlı
 → Birkaç saniye bekle, kendisi geri açar. Açmazsa asistanı durdurup tekrar başlat.
 
 **Yanlış tuşa basıyor / tuşu bulamıyor**
-→ Deneme modunu aç, Test ekranından o tuşun yerini göster. Düzelmezse aşağıdaki gibi kaydı gönder.
-
-**Kaydı gönder**
-→ Uygulamada en alttaki **"Kaydı gönder"**e bas, sana uygulamayı veren kişiye WhatsApp'tan gönder. Kayıtta **ses yok**, sadece duyduğu cümleler ve tuş yazıları var.
+→ Deneme modunu aç, Test ekranından o tuşun yerini göster, Kaydet de.
 
 ---
 
