@@ -1,0 +1,31 @@
+name: yayinla
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Sürüm etiketi (ör. v0.9.5)"
+        required: true
+permissions:
+  contents: write
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Taslaktaki APK'yı yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          DRAFT_ID=$(gh api "repos/$REPO/releases" --jq ".[] | select(.draft and .name == \"taslak-$TAG\") | .id" | head -1)
+          test -n "$DRAFT_ID"
+          mkdir yayin && cd yayin
+          gh api "repos/$REPO/releases/$DRAFT_ID" --jq .body > notlar.md
+          for id in $(gh api "repos/$REPO/releases/$DRAFT_ID/assets" --jq '.[] | select(.name | endswith(".apk")) | .id'); do
+            name=$(gh api "repos/$REPO/releases/assets/$id" --jq .name)
+            curl -sSfL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/octet-stream" -o "$name" "https://api.github.com/repos/$REPO/releases/assets/$id"
+          done
+          ls -la
+          gh release create "$TAG" ./*.apk -R "$REPO" --title "Kurye Asistan ${TAG#v}" --notes-file notlar.md --latest
+          gh api -X DELETE "repos/$REPO/releases/$DRAFT_ID"
