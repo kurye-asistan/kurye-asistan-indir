@@ -6,6 +6,14 @@
 >
 > İlk kez kuruyorsan aşağıdaki adımları **sırayla** yap. Toplam 10 dakika sürer, **vardiyadan önce, Wi-Fi'de** yap.
 
+## 🎬 Önce videoyu izle
+
+Uygulama ne yapar, nasıl kullanılır, videoda baştan sona gösterdim. Resme dokun, YouTube'da açılsın:
+
+[![Kurye Asistan tanıtım videosu (YouTube'da izle)](https://img.youtube.com/vi/4gg1gBjE0Cg/maxresdefault.jpg)](https://www.youtube.com/watch?v=4gg1gBjE0Cg)
+
+▶️ **[Videoyu YouTube'da izle](https://www.youtube.com/watch?v=4gg1gBjE0Cg)**
+
 ---
 
 ## İçindekiler
