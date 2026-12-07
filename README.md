@@ -6,13 +6,21 @@
 >
 > İlk kez kuruyorsan aşağıdaki adımları **sırayla** yap. Toplam 10 dakika sürer, **vardiyadan önce, Wi-Fi'de** yap.
 
-## 🎬 Önce videoyu izle
+## 🎬 Önce videoları izle
 
-Uygulama ne yapar, nasıl kullanılır, videoda baştan sona gösterdim. Resme dokun, YouTube'da açılsın:
+Resme dokun, YouTube'da açılsın.
+
+**1) Uygulama ne yapar, nasıl kullanılır?**
 
 [![Kurye Asistan tanıtım videosu (YouTube'da izle)](https://img.youtube.com/vi/4gg1gBjE0Cg/maxresdefault.jpg)](https://www.youtube.com/watch?v=4gg1gBjE0Cg)
 
-▶️ **[Videoyu YouTube'da izle](https://www.youtube.com/watch?v=4gg1gBjE0Cg)**
+▶️ **[Tanıtım videosunu izle](https://www.youtube.com/watch?v=4gg1gBjE0Cg)**
+
+**2) Kurulum baştan sona (3 dakika)**: Play Koruma, APK kurulumu, kısıtlanmış ayar, erişilebilirlik izni.
+
+[![Kurye Asistan kurulum videosu (YouTube'da izle)](https://img.youtube.com/vi/cYrURzf9mIs/maxresdefault.jpg)](https://www.youtube.com/watch?v=cYrURzf9mIs)
+
+▶️ **[Kurulum videosunu izle](https://www.youtube.com/watch?v=cYrURzf9mIs)**: [Play Koruma](https://www.youtube.com/watch?v=cYrURzf9mIs&t=0s) · [APK kurulumu](https://www.youtube.com/watch?v=cYrURzf9mIs&t=25s) · [Kısıtlanmış ayar](https://www.youtube.com/watch?v=cYrURzf9mIs&t=101s) · [Erişilebilirlik izni](https://www.youtube.com/watch?v=cYrURzf9mIs&t=170s)
 
 ---
 
@@ -56,7 +64,11 @@ Uygulama ne yapar, nasıl kullanılır, videoda baştan sona gösterdim. Resme d
 
 ## 3. Kurulum adım adım
 
+> 🎬 Bütün adımları videoda görmek istersen: **[Kurulum videosu (3 dk)](https://www.youtube.com/watch?v=cYrURzf9mIs)**. Her adımın altında videonun o kısmına giden bağlantı da var.
+
 ### Adım 1 — Play Koruma'yı (Play Protect) geçici olarak kapat
+
+🎬 [Videoda izle](https://www.youtube.com/watch?v=cYrURzf9mIs&t=0s)
 
 Uygulama Play Store'da olmadığı için Google'ın Play Koruma'sı kurulumu engelleyebilir ya da "zararlı olabilir" diyebilir. Kurulum için birkaç dakikalığına kapat:
 
@@ -69,6 +81,8 @@ Uygulama Play Store'da olmadığı için Google'ın Play Koruma'sı kurulumu eng
 > Kapatmak istemiyorsan önce kapatmadan dene: kurulumda "Play Protect tarafından engellendi" penceresi çıkarsa **"Ayrıntılar" > "Yine de yükle"** de. Bu seçenek çıkmazsa yukarıdaki gibi kapat.
 
 ### Adım 2 — APK'yı indir ve kur
+
+🎬 [Videoda izle](https://www.youtube.com/watch?v=cYrURzf9mIs&t=25s)
 
 1. Bu sayfanın en üstündeki **[Kurulum dosyasını indir](../../releases/latest)** bağlantısına dokun.
 2. Açılan sayfada en alttaki **"Assets"** kısmında **`KuryeAsistan-x.y.z.apk`** dosyasına dokun, iner.
@@ -94,6 +108,8 @@ Kurye Asistan'ı açınca en üstte bir **kurulum kartı** çıkar. Kartta sadec
 
 **b) Erişilebilirlik izni → "Aç"**
 
+🎬 [Videoda izle](https://www.youtube.com/watch?v=cYrURzf9mIs&t=170s)
+
 Bu izin, asistanın kurye uygulamasındaki tuşları görüp basabilmesi için şart. "Aç"a basınca telefonun Erişilebilirlik ayarı açılır:
 
 | Telefon | Nereden |
@@ -107,6 +123,8 @@ Bu izin, asistanın kurye uygulamasındaki tuşları görüp basabilmesi için �
 - Xiaomi / POCO'da "İzin ver" tuşu birkaç saniye gri kalabilir, **10 saniye bekle**, sonra bas.
 
 **⚠️ Anahtar gri ya da "Kısıtlanmış ayar" uyarısı çıkıyorsa (Android 13 ve üstü):**
+
+🎬 [Videoda izle](https://www.youtube.com/watch?v=cYrURzf9mIs&t=101s)
 
 Android, siteden indirilen uygulamaların bu iznini önce kilitler. Kilidi şöyle kaldır:
 
